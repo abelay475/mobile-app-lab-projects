@@ -87,7 +87,6 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 if(validate(name) || validate(phonenumber)|| validate(contactid))
                 {
-                    db.addContact(new Contact(name.getText().toString(), phonenumber.getText().toString()));
                     db.updatedata(contactid.getText().toString(),
                             name.getText().toString(),phonenumber.getText().toString());
                     Toast.makeText(getApplicationContext(),"Update successful",Toast.LENGTH_LONG).show();
